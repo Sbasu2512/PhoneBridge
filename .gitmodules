@@ -1,0 +1,6 @@
+[submodule "desktop"]
+	path = desktop
+	url = https://github.com/Sbasu2512/phone-bridge-desktop
+[submodule "mobile"]
+	path = mobile
+	url = https://github.com/Sbasu2512/phone-bridge-mobile
